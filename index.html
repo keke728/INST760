@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INST760 Data Visualization</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='47.0' cy='32.0' rx='15' ry='10' transform='rotate(0 47.0 32.0)' fill='%23ec5c9c'/%3E%3Cellipse cx='39.5' cy='45.0' rx='15' ry='10' transform='rotate(60 39.5 45.0)' fill='%23ec5c9c'/%3E%3Cellipse cx='24.5' cy='45.0' rx='15' ry='10' transform='rotate(120 24.5 45.0)' fill='%23ec5c9c'/%3E%3Cellipse cx='17.0' cy='32.0' rx='15' ry='10' transform='rotate(180 17.0 32.0)' fill='%23ec5c9c'/%3E%3Cellipse cx='24.5' cy='19.0' rx='15' ry='10' transform='rotate(240 24.5 19.0)' fill='%23ec5c9c'/%3E%3Cellipse cx='39.5' cy='19.0' rx='15' ry='10' transform='rotate(300 39.5 19.0)' fill='%23ec5c9c'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%232470ad'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="roughSm" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.14" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter>
+<filter id="roughTitle" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="9"/><feDisplacementMap in="SourceGraphic" scale="2"/></filter>
+<filter id="roughLn" x="-30%" y="-2%" width="160%" height="104%"><feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+</defs></svg>
+<div class="grain" id="grain" aria-hidden="true"></div>
+
+<header class="band open">
+  <div class="top">
+    <h1 class="mis" aria-label="Data Visualization"><span class="p" aria-hidden="true">Data<br>Visualization</span><span class="b" aria-hidden="true">Data<br>Visualization</span></h1>
+    <div class="code"><img src="images/umd-seal-painted.webp" alt="University of Maryland seal" width="80" height="80"><span id="code">INST760</span></div>
+  </div>
+  <div class="stage" id="stage"><canvas id="dots" role="img" aria-label="A sparse bar chart made of blue and pink dots, each dot one data point. The bars rise from left to right. Dots near the cursor bloom into small blue or pink flowers, then close back into dots."></canvas></div>
+  <div class="facts">
+    <p class="hint" aria-hidden="true">move across the dots to let them bloom</p>
+    <p class="det" id="det"></p>
+  </div>
+</header>
+
+<section class="band about" id="about">
+  <div class="wrap">
+    <h2 class="kicker">About the course</h2>
+    <p class="lead" id="lead"></p>
+    <p class="sub" id="sub"></p>
+  </div>
+  <div class="wrap rhythm" id="rhythm"><svg id="rhythmArt" aria-hidden="true"></svg>
+    </div>
+</section>
+
+<section class="band obj" id="outcomes">
+  <div class="wrap">
+    <h2>By the end of the course</h2>
+    <div class="grid">
+      <div class="fig"><svg viewBox="0 0 400 400" aria-hidden="true"><defs><filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter></defs><g id="figPk"></g><g id="figBl" filter="url(#rough)"></g></svg></div>
+      <div id="steps"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sched" id="schedule">
+  <div class="wrap">
+    <h2>Week by week</h2>
+    <div class="chapters" id="chapters"></div>
+  </div>
+</section>
+
+<section class="band work" id="work">
+  <div class="wrap">
+    <div class="whead"><h2>Student work</h2><p class="soft">A few projects from this semester. Pick a flower to see one.</p></div>
+    <div class="garden" id="garden"><svg id="gardenArt" role="group" aria-label="Student projects and in-class activities drawn as a garden"></svg><div class="gtip" id="gtip" aria-hidden="true"></div></div>
+    <div class="panel" id="panel" aria-live="polite"></div>
+    <div class="foot"><a class="ldc" href="https://lived-data.org"><img src="images/lived-data-collective.png" alt="Lived Data Collective" width="56" height="56"></a><div class="ftxt"><span>Designed by Keke Wu</span><span id="copy">&copy; University of Maryland, College Park</span></div></div>
+  </div>
+</section>
+
+<script src="semesters/fall-2026/content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
